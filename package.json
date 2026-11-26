@@ -1,0 +1,29 @@
+{
+  "name": "scrubpaste",
+  "version": "1.0.0",
+  "private": true,
+  "description": "100% local browser studio for repairing broken PDF copy-paste formatting, scrubbing and restoring PII in AI prompts, stripping URL trackers, and converting messy tables into CSV, Markdown, and JSON.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate-plugins": "node scripts/validate-plugins.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

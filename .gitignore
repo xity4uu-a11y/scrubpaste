@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Caches and logs
+.vite/
+.vitest/
+coverage/
+*.log
+npm-debug.log*
+
+# Database and temp files
+*.db
+*.db-*
+*.sqlite*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
