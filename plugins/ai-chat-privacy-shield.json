@@ -1,0 +1,26 @@
+{
+  "id": "ai-chat-privacy-shield",
+  "name": "AI Chat Privacy Shield",
+  "version": "1.0.0",
+  "description": "Full reversible redaction preset for prompts headed to external LLMs. Masks emails, phone numbers, national IDs, IBANs, Luhn-verified cards, IPv4 addresses, and high-entropy bearer tokens.",
+  "author": "xity4uu-a11y",
+  "mode": "pii",
+  "tags": ["ai-privacy", "pii", "redaction", "reversible-vault"],
+  "rules": {
+    "piiScrubber": {
+      "categories": {
+        "EMAIL": true,
+        "PHONE": true,
+        "CNIC": true,
+        "SSN": true,
+        "IBAN": true,
+        "CARD": true,
+        "IPV4": true,
+        "TOKEN": true
+      },
+      "strictIbanChecksum": true,
+      "strictLuhnCheck": true,
+      "minTokenEntropy": 3.2
+    }
+  }
+}

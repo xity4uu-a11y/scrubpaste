@@ -1,0 +1,26 @@
+{
+  "id": "south-asia-id-masker",
+  "name": "South Asia ID & Banking Masker",
+  "version": "1.0.0",
+  "description": "Focused masking preset for Pakistani and South Asian records covering CNIC (XXXXX-XXXXXXX-X), +92/03xx mobile numbers, PK IBANs, and email addresses while leaving IPs and code identifiers readable.",
+  "author": "xity4uu-a11y",
+  "mode": "pii",
+  "tags": ["cnic", "pakistan", "south-asia", "iban", "phone"],
+  "rules": {
+    "piiScrubber": {
+      "categories": {
+        "EMAIL": true,
+        "PHONE": true,
+        "CNIC": true,
+        "SSN": false,
+        "IBAN": true,
+        "CARD": true,
+        "IPV4": false,
+        "TOKEN": true
+      },
+      "strictIbanChecksum": true,
+      "strictLuhnCheck": true,
+      "minTokenEntropy": 3.4
+    }
+  }
+}

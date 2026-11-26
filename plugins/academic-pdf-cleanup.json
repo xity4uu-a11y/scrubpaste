@@ -1,0 +1,20 @@
+{
+  "id": "academic-pdf-cleanup",
+  "name": "Academic PDF Cleanup",
+  "version": "1.0.0",
+  "description": "Repairs two-column PDF paper extracts by rejoining broken line wraps, healing end-of-line hyphenation, normalizing fi/fl/ff ligatures, and stripping invisible copy-paste markers.",
+  "author": "xity4uu-a11y",
+  "mode": "pdf",
+  "tags": ["pdf", "academic", "research", "ligatures"],
+  "rules": {
+    "textCleaner": {
+      "rejoinLineWraps": true,
+      "rejoinHyphenation": true,
+      "normalizeLigatures": true,
+      "normalizeQuotesAndDashes": true,
+      "stripHiddenChars": true,
+      "collapseExtraSpaces": true,
+      "stripUrlTrackers": true
+    }
+  }
+}

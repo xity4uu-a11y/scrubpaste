@@ -1,0 +1,18 @@
+{
+  "id": "link-tracker-stripper",
+  "name": "Link Tracker Stripper",
+  "version": "1.0.0",
+  "description": "Removes UTM campaign tags, click IDs (fbclid, gclid, yclid, msclkid), social share parameters (igsh, si, ref), and newsletter trackers while canonically sorting real query parameters.",
+  "author": "xity4uu-a11y",
+  "mode": "url",
+  "tags": ["url", "privacy", "utm", "tracking"],
+  "rules": {
+    "urlCleaner": {
+      "stripKnownTrackers": true,
+      "stripUtmParams": true,
+      "sortQueryParams": true,
+      "preserveHash": true,
+      "customStripParams": ["source", "campaign", "affiliate_id"]
+    }
+  }
+}

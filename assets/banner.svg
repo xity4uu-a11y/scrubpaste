@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="scrubpaste local browser studio banner">
+  <rect width="1200" height="360" fill="#FAFAFA" />
+  <rect x="16" y="16" width="1168" height="328" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="56" y1="224" x2="1144" y2="224" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="328" y1="224" x2="328" y2="320" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="600" y1="224" x2="600" y2="320" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="872" y1="224" x2="872" y2="320" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Wordmark badge -->
+  <rect x="56" y="54" width="44" height="44" rx="10" fill="#18181B" />
+  <text x="78" y="82" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="-0.5">sp</text>
+
+  <!-- Title & Local Badge -->
+  <text x="116" y="84" fill="#111113" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">scrubpaste</text>
+
+  <rect x="310" y="61" width="234" height="28" rx="14" fill="#EEF7F1" stroke="#CDE7D7" stroke-width="1" />
+  <text x="427" y="79" text-anchor="middle" fill="#1B653C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">0 BYTES UPLOADED / BROWSER RAM</text>
+
+  <rect x="996" y="61" width="148" height="28" rx="14" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" />
+  <text x="1070" y="79" text-anchor="middle" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">v1.0.0  |  EN / URDU</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="138" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="18">
+    Local copy-paste repair, reversible AI-prompt PII scrubber, URL tracker cleaner, and messy table converter.
+  </text>
+  <text x="56" y="168" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    React 19 + TypeScript + Strict CSP (connect-src 'none')  |  5 Validated Community Presets  |  Zero Telemetry
+  </text>
+
+  <!-- Four capability columns -->
+  <text x="56" y="256" fill="#111113" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">01  PDF Copy-Paste Repair</text>
+  <text x="56" y="279" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">Rejoin mid-sentence wraps, heal</text>
+  <text x="56" y="297" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">hyphenation, ligatures &amp; U+200B junk</text>
+
+  <text x="348" y="256" fill="#111113" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">02  Reversible AI PII Vault</text>
+  <text x="348" y="279" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">Mask emails, CNIC, SSN, IBAN, Luhn</text>
+  <text x="348" y="297" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">cards &amp; tokens, then restore locally</text>
+
+  <text x="620" y="256" fill="#111113" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">03  URL Tracker Cleaner</text>
+  <text x="620" y="279" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">Strip utm_*, fbclid, gclid, igsh &amp; si</text>
+  <text x="620" y="297" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">while keeping real query parameters</text>
+
+  <text x="892" y="256" fill="#111113" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">04  Table -&gt; CSV / MD / JSON</text>
+  <text x="892" y="279" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">Auto-detect TSV, pipe &amp; PDF gutters</text>
+  <text x="892" y="297" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="12.5">with OWASP CSV formula protection</text>
+</svg>

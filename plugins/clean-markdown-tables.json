@@ -1,0 +1,19 @@
+{
+  "id": "clean-markdown-tables",
+  "name": "Clean Markdown & Safe CSV Tables",
+  "version": "1.0.0",
+  "description": "Auto-detects messy PDF space-aligned tables, TSV spreadsheet pastes, and pipe blocks, producing aligned GitHub-Flavored Markdown and OWASP formula-neutralized RFC 4180 CSV.",
+  "author": "xity4uu-a11y",
+  "mode": "table",
+  "tags": ["tables", "markdown", "csv", "owasp"],
+  "rules": {
+    "tableParser": {
+      "delimiter": "auto",
+      "hasHeader": true,
+      "trimCells": true,
+      "neutralizeCsvFormulas": true,
+      "inferJsonTypes": true,
+      "markdownAlignColumns": true
+    }
+  }
+}
